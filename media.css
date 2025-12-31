@@ -1,0 +1,86 @@
+
+
+.navbar-nav {
+    margin: auto;
+  }
+  .navbar-brand img {
+    height: 60px;
+  }
+  @media (max-width: 771px) {
+    .navbar-nav {
+      margin: 0;
+    }
+
+    .fix {
+      display: block !important;
+      position: fixed !important;
+      left: 0 !important;
+      top: 0 !important;
+    }
+    .logo a img {
+      height: 2.75rem ;
+      width: 8.75rem ;
+      margin-left: 5px;
+  }
+  .addsize {
+    font-size: 2rem;
+  }
+ 
+  .detail {
+    font-size: .7rem;
+   
+}
+.bor {
+  border: none;
+
+}
+
+.smallnav1 {
+  position: absolute;
+  right: 0;
+  top: 1.8rem;
+  
+}
+.smallnav2 {
+  position: absolute;
+  right: 6rem;
+  top: 1.8rem;
+  border-left: none;
+  padding-left: 2rem;
+  
+}
+.brl {
+ border: none;
+}
+.brl1 {
+ border: none;
+}
+.time {
+  font-size: .7rem;
+}
+.brls {
+  border-left:none ;
+  
+}
+.end ul  {
+  font-size: .5rem;
+
+
+}
+
+.rajhov {
+  font-size: .9rem !important;
+} 
+
+
+
+
+  
+ 
+  
+
+
+
+
+
+  }
